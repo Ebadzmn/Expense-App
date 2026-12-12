@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./android/app/src/main/kotlin/com/mashiur/expenseapp/public/fonts/fa-solid-700.ttf"],
+      "args": ["./lib/homepage/edit/MonthlyBudgetNonPro/budget_service/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
